@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yifan Zhang | Independent Software Architect & AI Systems Consultant</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --surface: #131924;
+      --border: #232c3d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #60a5fa;
+      --accent-soft: rgba(96, 165, 250, 0.12);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 56px 24px 80px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 36px;
+      margin-bottom: 44px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: 36px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+    .subtitle {
+      font-size: 18px;
+      color: var(--muted);
+      max-width: 720px;
+      margin-bottom: 24px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: opacity 0.2s;
+    }
+    .btn:hover { opacity: 0.85; }
+    .btn-primary { background: var(--accent); color: #0b0f17; }
+    .btn-secondary { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
+
+    section { margin-bottom: 48px; }
+    h2 {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 20px;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    h2::before {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 18px;
+      background: var(--accent);
+      border-radius: 2px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px;
+    }
+    .card h3 {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #ffffff;
+    }
+    .card p, .card li {
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .case-study {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+    .case-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .case-header h3 { font-size: 17px; color: #ffffff; }
+    .case-tag { font-size: 12px; color: var(--accent); font-family: monospace; }
+    .case-study ul { padding-left: 18px; margin-top: 8px; }
+    .case-study li { margin-bottom: 6px; font-size: 14px; color: var(--muted); }
+
+    .tech-stack {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .pill {
+      font-size: 13px;
+      padding: 5px 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      color: var(--text);
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 28px;
+      color: var(--muted);
+      font-size: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">Available for Remote Contracts &amp; Technical Consulting</div>
+      <h1>Yifan Zhang</h1>
+      <p class="subtitle">
+        Independent Software Architect &amp; Full-Stack Engineer (10+ Years Experience).
+        Former Senior Software Engineer at <strong>HSBC</strong> and Enterprise Cloud Architect.
+        I design and deliver production-grade AI/RAG pipelines, high-concurrency backend systems, and resilient cloud architectures for global startups and businesses.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="mailto:[改成你的海外邮箱，如 yifanzhang.dev@gmail.com]">Contact via Email</a>
+        <a class="btn btn-secondary" href="https://github.com/[改成你的GitHub用户名]" target="_blank" rel="noopener">GitHub Profile</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Consulting &amp; Engineering Services</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Enterprise AI Agents &amp; RAG Systems</h3>
+          <p>End-to-end LLM application architecture using FastAPI, LangChain, Xinference, and Elasticsearch vector search—ready for private/hybrid cloud and Docker deployment.</p>
+        </div>
+        <div class="card">
+          <h3>High-Concurrency Backend Architecture</h3>
+          <p>Distributed microservices, high-throughput API gateways, and fault-tolerant data pipelines engineered for 10M+ daily requests and 99.999% SLA.</p>
+        </div>
+        <div class="card">
+          <h3>Performance &amp; Legacy Troubleshooting</h3>
+          <p>Root-cause resolution for P99 tail-latency spikes, memory leaks, concurrency deadlocks, and legacy Python-to-Java/cloud-native system migrations.</p>
+        </div>
+        <div class="card">
+          <h3>Architecture-Grade MVPs &amp; Audits</h3>
+          <p>Clean, strongly typed starter codebases (OpenAPI/Swagger contracts, automated tests, observability) plus financial-grade Code Reviews and security hardening.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Selected Architecture &amp; Delivery Highlights</h2>
+
+      <div class="case-study">
+        <div class="case-header">
+          <h3>Enterprise Multimodal LLM + RAG Knowledge Platform</h3>
+          <span class="case-tag">Java Spring Cloud · Python Flask · LangChain · Elasticsearch · Kafka</span>
+        </div>
+        <ul>
+          <li>Architected an end-to-end knowledge platform split into ingestion/parsing, vector indexing, model inference orchestration, and multimodal search.</li>
+          <li>Built streaming document pipelines with Kafka and decoupled LLM serving via Xinference, supporting both local and external foundation models.</li>
+          <li>Implemented hybrid retrieval and personalized re-ranking pipelines backed by distributed Elasticsearch vector indices.</li>
+        </ul>
+      </div>
+
+      <div class="case-study">
+        <div class="case-header">
+          <h3>Global Banking Core Systems &amp; Compliance Engineering (HSBC)</h3>
+          <span class="case-tag">Enterprise Java · Distributed Systems · Cross-Border Collaboration</span>
+        </div>
+        <ul>
+          <li>Engineered and maintained mission-critical financial services with strict regulatory compliance, auditability, and zero-incident deployment standards.</li>
+          <li>Collaborated across international time zones in English-first engineering workflows, driving legacy refactoring and system resilience.</li>
+        </ul>
+      </div>
+
+      <div class="case-study">
+        <div class="case-header">
+          <h3>Cloud Security Telemetry &amp; Real-Time Threat Analytics</h3>
+          <span class="case-tag">Spring Boot · Elasticsearch · Redis · Cloud-Native</span>
+        </div>
+        <ul>
+          <li>Led architecture and migration from a prototype Python codebase to cloud-native Java microservices, cutting codebase size by 30%+ while improving reliability.</li>
+          <li>Replaced slow relational queries with Elasticsearch (180-day alert persistence) and Redis caching, eliminating dashboard latency bottlenecks.</li>
+          <li>Designed active-active asset synchronization workflows to prevent duplicate scheduled tasks and guarantee data consistency.</li>
+        </ul>
+      </div>
+
+      <div class="case-study">
+        <div class="case-header">
+          <h3>High-Throughput Real-Time Classification &amp; URL Risk Engine</h3>
+          <span class="case-tag">Spring Boot · Flask · RocksDB/Pika · Docker · 99.999% SLA</span>
+        </div>
+        <ul>
+          <li>Built a read/write-separated real-time URL and text classification system handling 10M+ daily API calls at 99.999% availability.</li>
+          <li>Integrated high-speed distributed key-value storage (RocksDB over Redis protocol) for sub-millisecond fuzzy lookup and containerized rolling upgrades.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Core Technology Stack</h2>
+      <div class="tech-stack">
+        <span class="pill">Java 21 / Spring Boot / Spring Cloud</span>
+        <span class="pill">Python / FastAPI / Flask</span>
+        <span class="pill">LangChain / RAG / Xinference</span>
+        <span class="pill">Elasticsearch / Redis / MySQL</span>
+        <span class="pill">Kafka / Distributed Systems</span>
+        <span class="pill">Docker / Cloud-Native</span>
+        <span class="pill">Vue 3 / TypeScript / OpenAPI</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Engineering Philosophy &amp; Background</h2>
+      <div class="card">
+        <p style="margin-bottom: 10px;">
+          <strong>Clean Code &amp; Type Safety:</strong> Strict type discipline (Java 21 Records / Python PEP 484 Type Hints), explicit API contracts, idempotency, observability, and containerized delivery with documentation.
+        </p>
+        <p>
+          <strong>Education:</strong> B.Eng. in Software Engineering, Xidian University.
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Yifan Zhang · Independent Software Consulting</span>
+      <span>Email: <a href="mailto:zw531129@outlook.com">zw531129@outlook.com</a></span>
+    </footer>
+  </div>
+</body>
+</html>
